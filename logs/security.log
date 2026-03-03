@@ -1,0 +1,16 @@
+[2025-04-30 10:17:02] [IP: ::1] Invalid CSRF token
+[2025-04-30 10:18:01] [IP: ::1] Invalid CSRF token
+[2025-04-30 10:21:33] [IP: ::1] Locked account access attempt: 1
+[2025-04-30 10:35:16] [IP: ::1] Locked account access attempt: 1
+[2025-04-30 10:35:31] [IP: ::1] Telegram notification failed: {"ok":false,"error_code":400,"description":"Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 229"}
+[2025-04-30 10:35:43] [IP: ::1] Telegram notification failed: {"ok":false,"error_code":400,"description":"Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 229"}
+[2025-04-30 10:36:20] [IP: ::1] Telegram notification failed: {"ok":false,"error_code":400,"description":"Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 229"}
+[2025-04-30 10:37:37] [IP: ::1] Telegram notification failed: {"ok":false,"error_code":400,"description":"Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 278"}
+[2025-04-30 10:49:34] [IP: ::1] Telegram notification failed: {"ok":false,"error_code":400,"description":"Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 285"}
+[2025-05-08 11:51:06] [IP: ::1] Telegram notification failed: {"ok":false,"error_code":404,"description":"Not Found"}
+[2025-05-08 19:44:28] [IP: ::1] Telegram notification failed: {"ok":false,"error_code":404,"description":"Not Found"}
+[2025-05-08 19:45:24] [IP: ::1] Telegram notification failed: {"ok":false,"error_code":404,"description":"Not Found"}
+[2025-05-08 20:05:26] [IP: ::1] Telegram notification failed: {"ok":false,"error_code":404,"description":"Not Found"}
+[2025-05-08 20:05:27] [IP: ::1] Telegram notification failed: {"ok":false,"error_code":404,"description":"Not Found"}
+[2025-05-10 13:55:13] [IP: ::1] Telegram notification failed: {"ok":false,"error_code":404,"description":"Not Found"}
+[2025-05-20 10:46:44] [IP: ::1] Telegram notification failed: {"ok":false,"error_code":404,"description":"Not Found"}
